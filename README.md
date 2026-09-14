@@ -13,7 +13,7 @@ python main.py input.jpg output.jpg
 
 
 ---
-**Last updated:** 2026-09-08
+**Last updated:** 2026-09-14
 
 
 ## Requirements
